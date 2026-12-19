@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Baku Coffee House</title>
+    <style>
+        body {
+            background-color: #ede8e4;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #3b2b24;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        header h1 {
+            font-family: Georgia, serif;
+            font-size: 32px;
+            margin: 0;
+            font-weight: normal;
+        }
+
+        header p {
+            font-style: italic;
+            font-size: 13px;
+            color: #d1c7bd;
+            margin-top: 8px;
+        }
+
+        .wrapper {
+            width: 750px;
+            margin: 30px auto auto;
+        }
+
+        .section {
+            background-color: white;
+            border: 1px solid #dcd6d0;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-left: 4px solid #d97706; 
+        }
+
+        .section h2 {
+            font-size: 18px;
+            color: #2c221e;
+            margin-top: 0;
+            margin-bottom: 20px;
+        }
+
+        .font-card {
+            background-color: #fef3c7;
+            border: 1px solid #fcd34d;
+            padding: 15px;
+            width: 145px;
+            display: inline-block;
+            vertical-align: top;
+            margin-right: 8px;
+        }
+
+        .font-card p.font-name {
+            font-size: 11px;
+            color: #78716c;
+            margin: 0 0 10px 0;
+        }
+
+        .font-card p.sample {
+            font-size: 14px;
+            margin: 0;
+            color: #2c221e;
+        }
+
+        .f-times { font-family: "Times New Roman", serif; }
+        .f-arial { font-family: Arial, sans-serif; }
+        .f-courier { font-family: "Courier New", monospace; }
+        .f-audiowide { font-family: monospace; font-weight: bold; } 
+
+        .style-list p {
+            margin: 8px 0;
+            font-size: 14px;
+            color: #2c221e;
+        }
+
+        .menu-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .menu-table td {
+            padding: 12px 0;
+            border-bottom: 1px dotted #d1d5db;
+            font-size: 15px;
+        }
+
+        .price {
+            text-align: right;
+            color: #c2410c;
+            font-weight: bold;
+        }
+
+        .contact-info p {
+            margin: 10px 0;
+            font-size: 14px;
+            color: #332924;
+        }
+
+        .social-container {
+            margin-top: 20px;
+        }
+
+        .social-btn {
+            display: inline-block;
+            width: 35px;
+            height: 35px;
+            background-color: #3b2b24;
+            color: white;
+            text-align: center;
+            line-height: 35px; 
+            border-radius: 50%;
+            margin-right: 10px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>☕ Baku Coffee House</h1>
+        <p>Fresh coffee every morning since 2010</p>
+    </header>
+
+    <div class="wrapper">
+
+        <div class="section">
+            <h2>Part 1 — Font Families</h2>
+            
+            <div class="font-card">
+                <p class="font-name">"Times New Roman", serif</p>
+                <p class="sample f-times">Fresh coffee every morning</p>
+            </div>
+
+            <div class="font-card">
+                <p class="font-name">Arial, sans-serif</p>
+                <p class="sample f-arial">Fresh coffee every morning</p>
+            </div>
+
+            <div class="font-card">
+                <p class="font-name">"Courier New", monospace</p>
+                <p class="sample f-courier">Fresh coffee every morning</p>
+            </div>
+
+            <div class="font-card" style="margin-right: 0;">
+                <p class="font-name">Audiowide (Google Font)</p>
+                <p class="sample f-audiowide">Fresh coffee every morning</p>
+            </div>
+
+            <h2 style="margin-top: 25px;">Font Style, Weight & Variant</h2>
+            <div class="style-list">
+                <p style="font-style: normal;"><b>font-style: normal</b> — Espresso</p>
+                <p style="font-style: italic;"><b>font-style: italic</b> — Espresso</p>
+                <p style="font-weight: bold;"><b>font-weight: bold</b> — Espresso</p>
+                <p style="font-variant: small-caps; text-transform: uppercase;"><b>font-variant: small-caps</b> — Espresso</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Part 2 — Our Menu</h2>
+            <table class="menu-table">
+                <tr>
+                    <td>☕ Cappuccino</td>
+                    <td class="price">4.50 ₼</td>
+                </tr>
+                <tr>
+                    <td>🫖 Azerbaijani Tea</td>
+                    <td class="price">3.00 ₼</td>
+                </tr>
+                <tr>
+                    <td>🍰 Cheesecake</td>
+                    <td class="price">6.00 ₼</td>
+                </tr>
+                <tr>
+                    <td>🍨 Ice Cream</td>
+                    <td class="price">3.50 ₼</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="section">
+            <h2>Part 3 — Contact Us</h2>
+            <div class="contact-info">
+                <p>📍 28 Nizami Street, Baku</p>
+                <p>📞 +994 12 555 12 12</p>
+                <p>✉ hello@bakucoffee.az</p>
+                <p>🕒 Every day 08:00 – 22:00</p>
+            </div>
+
+            <div class="social-container">
+                <span class="social-btn">f</span>
+                <span class="social-btn">in</span>
+                <span class="social-btn">t</span>
+                <span class="social-btn">y</span>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>

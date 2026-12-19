@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Box Model & Outline Workshop</title>
+    <style>
+        .container {
+            display: grid;
+            grid-template-columns: repeat(4, max-content);
+            gap: 10px;
+        }
+
+
+
+        h1 {
+            text-align: center;
+        }
+
+        .content {
+            margin: 20px;
+            border: 5px black solid;
+            padding: 25px;
+            width: 300px;
+            background-color: lightblue;
+            text-align: center;
+        }
+
+        fieldset{
+            margin-bottom: 20px;
+
+        }
+
+        .yasil {
+            border-left: 3px solid limegreen;
+            padding-left: 5px;
+        }
+
+        .container p {
+            width: 70px;
+            height: 30px;
+            text-align: center;
+            background-color: antiquewhite;
+            border-color: green;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0;
+        }
+
+        p.dotted { border-style: dotted; }
+        p.dashed { border-style: dashed; }
+        p.solid { border-style: solid; }
+        p.groove { border-style: groove; }
+        p.ridge { border-style: ridge; }
+        p.inset { border-style: inset; }
+        
+        p.outset { 
+            border-style: outset; 
+            border-color: lightgreen; 
+        }
+        p.double { 
+            border-style: double; 
+            border-color: lightgreen; 
+        }
+
+        .follow1 {
+            border: 3px green solid;
+            width: 300px;
+            padding: 15px;
+        }
+
+        .follow2 {
+            border: 3px blue dashed;
+            width: 300px;
+            padding: 15px;
+        }
+
+        .follow3 {
+            border: 3px yellow dotted;
+            width: 300px;
+            padding: 15px;
+        }
+
+        .follow {
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            gap: 10px;
+
+        }
+
+        .name {
+            border: solid black;
+            width: 50px;
+            height: 50px;
+            background: black;
+            border-radius: 50%;
+            color: white;
+            text-align: center;
+            line-height: 50px; 
+            margin: 0 auto;
+        }
+
+        button {
+            background-color: white;
+            border: 5px red solid;
+            margin: 20px auto;
+            display: block;
+            height: 40px;
+            width: 70px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Box Model & Outline Workshop</h1>
+
+    <fieldset>
+        <h3 class="yasil">Part 1 - Outline Styles</h3>
+        <div class="container">
+            <p class="dotted">dotted</p>
+            <p class="dashed">dashed</p>
+            <p class="solid">solid</p>
+            <p class="double">double</p>
+            <p class="groove">groove</p>
+            <p class="ridge">ridge</p>
+            <p class="inset">inset</p>
+            <p class="outset">outset</p>
+        </div>
+    </fieldset>
+
+    <fieldset>
+        <h3 class="yasil">Part 2 - Box Model</h3>
+        <div>
+            <h4 class="content">Content 300 * 80</h4>
+        </div>
+        <div>
+            <h4>Total width = 20+5+25+300+25+5+20 = <b>400px</b></h4>
+        </div>
+    </fieldset>
+
+    <fieldset>
+        <h3 class="yasil">Part 3 - Team Cards</h3>
+        <div class="follow">
+            <div class="follow1">
+                <p class="name"><b>AL</b></p>
+                <p style="text-align: center;"><b>Aysel Aliyeva</b></p>
+                <p style="text-align: center;">Frontend Developer</p>
+               <div></div>
+                <button>Follow</button>
+            </div>
+
+            <div class="follow2">
+                <p class="name"><b>RM</b></p>
+                <p style="text-align: center;"><b>Rashad Mammadov</b></p>
+                <p style="text-align: center;">UI/UX Designer</p>
+               <div></div>
+                <button>Follow</button>
+            </div>
+
+            <div class="follow3">
+                <p class="name"><b>NH</b></p>
+                <p style="text-align: center;"><b>Nigar Hasanova</b></p>
+                <p style="text-align: center;">Backend Developer</p>
+                <div></div>
+                <button>Follow</button>
+            </div>
+        </div>
+    </fieldset>
+
+</body>
+</html>
